@@ -46,6 +46,6 @@ $self = basename($_SERVER['PHP_SELF']);
   </div>
 </nav>
 <main class="container py-4">
-<?php if ($f = flash()): ?>
-  <div class="alert alert-<?= e($f[1]) ?> alert-dismissible fade show"><?= e($f[0]) ?><button class="btn-close" data-bs-dismiss="alert"></button></div>
+<?php if ($flash = flash()): ?>
+  <div class="alert alert-<?= e($flash[1]) ?> alert-dismissible fade show"><?= e($flash[0]) ?><button class="btn-close" data-bs-dismiss="alert"></button></div>
 <?php endif; ?>
