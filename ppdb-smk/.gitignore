@@ -1,0 +1,5 @@
+vendor/
+uploads/foto/*
+storage/berkas/*
+!uploads/foto/.htaccess
+!storage/berkas/.htaccess

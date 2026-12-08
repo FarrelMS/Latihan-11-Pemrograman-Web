@@ -1,0 +1,6 @@
+body { background:#f5f7fb; }
+.hero { background:linear-gradient(135deg,#0d6efd,#0a3d91); color:#fff; border-radius:1rem; }
+.card { border:0; box-shadow:0 2px 8px rgba(0,0,0,.06); }
+.table th { white-space:nowrap; }
+.foto-34 { width:150px; aspect-ratio:3/4; object-fit:cover; background:#e9ecef; border:1px solid #ced4da; border-radius:.25rem; }
+.foto-mini { width:36px; height:48px; object-fit:cover; background:#e9ecef; border-radius:.2rem; }
